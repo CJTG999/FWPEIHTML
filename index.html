@@ -11,7 +11,7 @@
 	<script type="text/javascript" src="./PsychEngine.js"></script>
 	
 	<style>
-		/* This centers the game box on the screen and paints the rest black */
+		/* Centers everything on the screen with a black background */
 		html, body {
 			margin: 0;
 			padding: 0;
@@ -24,18 +24,16 @@
 			overflow: hidden;
 		}
 
-		/* STRICT HARDCODED BOX for Chromebook (1517x852) */
 		#openfl-content {
-			width: 1517px !important;
-			height: 852px !important;
-			background: #000000;
-			position: relative;
+			width: 100vw;
+			height: 100vh;
 		}
 
-		/* Forces the canvas itself to perfectly match the hardcoded box */
+		/* This is where we stretch the image. The browser does the work, NOT the game. */
 		#openfl-content canvas {
-			width: 1517px !important;
-			height: 852px !important;
+			width: 100vw !important;
+			height: 100vh !important;
+			object-fit: contain; /* Keeps it strictly 16:9 without squishing Boyfriend */
 			display: block;
 		}
 
@@ -52,12 +50,12 @@
 	<div id="openfl-content"></div>
 	
 	<script type="text/javascript">
-		// We pass the exact Chromebook dimensions to the engine here
-		lime.embed ("PsychEngine", "openfl-content", 1517, 852, { 
+		// We lock the engine strictly to 1280x720 here, and forbid it from updating its resolution.
+		lime.embed ("PsychEngine", "openfl-content", 1280, 720, { 
 			parameters: {},
 			window: {
 				allowHighDPI: false,
-				resizable: false /* We tell the engine it is NOT allowed to resize */
+				resizable: false
 			}
 		});
 	</script>
