@@ -159975,7 +159975,7 @@ states_CreditsState.prototype = $extend(backend_MusicBeatState.prototype,{
 		}
 		this.grpOptions = new flixel_group_FlxTypedGroup();
 		this.add(this.grpOptions);
-		var defaultList = [["SSS Team"],["CJTG999","cj","Person who maks the things","https://scratch.mit.edu/users/CJTheGamer999/","4AF626"],["OfficialPoyo","poyo","Playtester and fren","https://scratch.mit.edu/users/OfficialPoyo","4AF626"],["AvaC","ava","Playtester and fren and fnf god","about:blank","4AF626"],["EricG","eric","Playtester and fren","https://scratch.mit.edu/users/oreothepoyo21/","4AF626"],["SamuelF","sam","fren","about:blank","4AF626"],["RANDY","van","Playtester and fren","https://about:blank","4AF626"]];
+		var defaultList = [["SSS Team"],["CJTG999","cj","Person who maks the things","https://scratch.mit.edu/users/CJTheGamer999/","4AF626"],["OfficialPoyo","poyo","Playtester and fren","https://scratch.mit.edu/users/OfficialPoyo","4AF626"],["AvaC","ava","Playtester and fren and fnf god","about:blank","4AF626"],["EricG","eric","Playtester and fren","https://scratch.mit.edu/users/oreothepoyo21/","4AF626"],["SamuelF","sam","fren","about:blank","4AF626"],["RANDY","van","Playtester and fren","about:blank","4AF626"],["Dylan","barnett","Playtester and fren","about:blank","4AF626"]];
 		var _g = 0;
 		while(_g < defaultList.length) {
 			var i = defaultList[_g];
