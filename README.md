@@ -8,6 +8,10 @@ because ive seen noone publicly compile a game just for the benefit of others, i
 
 - full rechart in Guns (hard diff.)
 
+- the song "Pico" on all difficulties is now a full chart of Hello (BF Mix) by some person on youtube
+
+- (WIP) 4th song in week 3, I charted Apocalypse by Pleasantries
+
 - partial rechart in MILF and Tutorial (hard diff.)
 
 - intro text (mostly inside jokes and/or memes)
