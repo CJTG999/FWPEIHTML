@@ -1,4 +1,4 @@
-# play the game on https://psych.ultrasupersecretsite.lol/
+# play the game on https://psych.ultrasupersecretsite.lol/ or https://psych.cjtg999.lol/
 -----
 because ive seen noone publicly compile a game just for the benefit of others, i took it upon myself to compile the latest possible version of psych engine that supports html 👍 (0.7.1h)
 -----
@@ -10,7 +10,9 @@ because ive seen noone publicly compile a game just for the benefit of others, i
 
 - the song "Pico" on all difficulties is now a full chart of Hello (BF Mix) by some person on youtube
 
-- (WIP) 4th song in week 3, I charted Apocalypse by Pleasantries
+- (WIP) the song "Philly Nice" on all difficulties is now a full chart of Apocalypse by Pleasantries
+
+- (WIP) the song "Blammed" on all difficulties is now a full chart of Godzilla by Eminem and JuiceWrld (999)
 
 - partial rechart in MILF and Tutorial (hard diff.)
 
