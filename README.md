@@ -1,6 +1,6 @@
 # play the game on https://psych.ultrasupersecretsite.lol/ or https://psych.cjtg999.lol/
 -----
-because ive seen noone publicly compile a game just for the benefit of others, i took it upon myself to compile the latest possible version of psych engine that supports html 👍 (0.7.1h)
+because ive seen noone publicly compile a game just for fun, with the files public and ready to play, i took it upon myself to compile the latest possible version of psych engine that supports html 👍 (0.7.1h)
 -----
 # CUSTOM ASSETS:
 -----
