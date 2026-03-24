@@ -1,1 +1,130 @@
-{"song":{"song":"Blammed","bpm":165.0,"needsVoices":true,"player1":"bf","player2":"pico","speed":2.3,"notes":[{"lengthInSteps":16,"mustHitSection":true,"sectionNotes":[]},{"lengthInSteps":16,"mustHitSection":true,"sectionNotes":[]},{"lengthInSteps":16,"mustHitSection":true,"sectionNotes":[]},{"lengthInSteps":16,"mustHitSection":true,"sectionNotes":[]},{"lengthInSteps":16,"mustHitSection":true,"sectionNotes":[]},{"lengthInSteps":16,"mustHitSection":true,"sectionNotes":[]},{"lengthInSteps":16,"mustHitSection":true,"sectionNotes":[]},{"lengthInSteps":16,"mustHitSection":true,"sectionNotes":[]},"generatedBy":"SNIFF ver.6"}
+{
+	"song": {
+		"song": "Blammed",
+		"bpm": 157,
+		"needsVoices": true,
+		"player1": "bf",
+		"player2": "pico",
+		"speed": 2.9000000000000004,
+		"notes": [
+			{
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"sectionNotes": [[0, 2, 240], [382.1656050955414, 1, 0], [764.3312101910828, 3, 0], [955.4140127388536, 0, 0], [1050.9554140127389, 1, 0], [1146.4968152866243, 2, 0], [1337.5796178343949, 3, 0]]
+			},
+			{
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"sectionNotes": [[1528.6624203821657, 1, 0], [1910.8280254777071, 1, 0], [2292.9936305732485, 1, 0], [2675.1592356687897, 1, 0], [2866.2420382165606, 1, 0]]
+			},
+			{
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"sectionNotes": [[3057.3248407643314, 3, 0], [3439.490445859873, 1, 0], [3630.5732484076434, 3, 0], [3821.6560509554142, 2, 0], [4203.821656050955, 1, 0], [4394.904458598727, 0, 0]]
+			},
+			{
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"sectionNotes": [[4585.987261146497, 2, 0]]
+			},
+			{
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"sectionNotes": [[6114.649681528663, 0, 0], [6592.356687898089, 2, 0], [6974.522292993631, 3, 0], [7165.605095541401, 2, 0], [7261.146496815287, 1, 0], [7547.770700636943, 1, 0], [7356.687898089172, 0, 0]]
+			},
+			{
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"sectionNotes": [[8503.184713375796, 2, 0], [7738.853503184714, 0, 0], [7929.9363057324845, 1, 0], [8121.019108280255, 2, 0], [8312.101910828025, 3, 0], [8885.350318471337, 1, 0], [9076.433121019109, 1, 0]]
+			},
+			{
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"sectionNotes": [[9267.51592356688, 2, 0], [9649.68152866242, 1, 0], [9840.764331210192, 3, 0], [10031.847133757963, 2, 0], [10414.012738853504, 2, 0], [10605.095541401275, 0, 0]]
+			},
+			{
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"sectionNotes": [[10796.178343949045, 2, 0], [11178.343949044585, 3, 0], [11369.426751592357, 2, 0], [11369.426751592357, 3, 0], [11560.509554140128, 2, 0]]
+			},
+			{
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"sectionNotes": [[12324.840764331211, 3, 0], [12515.923566878982, 1, 0], [12707.006369426752, 1, 0], [12898.089171974523, 1, 0], [13089.171974522294, 1, 0], [13471.337579617835, 3, 0], [13662.420382165606, 2, 0]]
+			},
+			{
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"sectionNotes": [[13853.503184713378, 1, 0], [14044.585987261149, 1, 0], [14235.668789808919, 1, 0], [14426.75159235669, 1, 0], [14617.834394904461, 1, 0]]
+			},
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": false, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] },
+			{ "lengthInSteps": 16, "mustHitSection": true, "sectionNotes": [] }
+		],
+		"gfVersion": "gf",
+		"player3": null,
+		"events": [],
+		"stage": "philly"
+	}
+}
