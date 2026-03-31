@@ -1,12 +1,12 @@
 {
 	"song": {
-		"song": "Sleep Well (BF Cover)",
+		"song": "Eggnog",
 		"bpm": 162,
 		"needsVoices": true,
-		"player1": "bf-cg5",
-		"player2": "cg5",
+		"player1": "bf",
+		"player2": "dad",
 		"gfVersion": "gf",
-		"speed": 2.5,
+		"speed": 3.1,
 		"notes": [
 			{
 				"lengthInSteps": 16,
