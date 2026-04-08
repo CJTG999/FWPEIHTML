@@ -165443,13 +165443,13 @@ states_TitleState.prototype = $extend(backend_MusicBeatState.prototype,{
 				this.deleteCoolText();
 				break;
 			case 14:
-				this.addMoreText("CJ");
+				this.addMoreText("Use");
 				break;
 			case 15:
-				this.addMoreText("Is");
+				this.addMoreText("DFJK");
 				break;
 			case 16:
-				this.addMoreText("Awesome");
+				this.addMoreText("lol");
 				break;
 			case 17:
 				this.skipIntro();
