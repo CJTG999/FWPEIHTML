@@ -165416,17 +165416,17 @@ states_TitleState.prototype = $extend(backend_MusicBeatState.prototype,{
 				this.createCoolText(["SSS by"],40);
 				break;
 			case 4:
-				this.addMoreText("CJTheGamer",40);
-				this.addMoreText("SamuelF",40);
+				this.addMoreText("CJ Shaffer",40);
+				this.addMoreText("On a chromebook",40);
 				break;
 			case 5:
 				this.deleteCoolText();
 				break;
 			case 6:
-				this.createCoolText(["Not associated","with"],-40);
+				this.createCoolText(["In association","with"],-40);
 				break;
 			case 8:
-				this.addMoreText("The Big E",-40);
+				this.addMoreText("The Big CJ",-40);
 				this.ngSpr.set_visible(true);
 				break;
 			case 9:
