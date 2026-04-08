@@ -165139,7 +165139,7 @@ states_TitleState.prototype = $extend(backend_MusicBeatState.prototype,{
 			this.titleText.animation.addByPrefix("press",backend_ClientPrefs.data.flashing ? "ENTER PRESSED" : "ENTER FREEZE",24);
 		} else {
 			this.newTitle = false;
-			this.titleText.animation.addByPrefix("idle","Press Enter to Begin",24);
+			this.titleText.animation.addByPrefix("idle","Press ZW50ZXI= to Begin",24);
 			this.titleText.animation.addByPrefix("press","ENTER PRESSED",24);
 		}
 		this.titleText.animation.play("idle");
