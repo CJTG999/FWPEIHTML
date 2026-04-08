@@ -6,6 +6,8 @@ because ive seen noone publicly compile a game just for fun, with the files publ
 -----
 - full rechart in Thorns (hard diff.)
 
+- full rechart in Roses (hard diff.)
+
 - full rechart in Guns (hard diff.)
 
 - the song "Pico" on all difficulties is now a full chart of Hello (BF Mix) by some person on youtube
@@ -14,9 +16,9 @@ because ive seen noone publicly compile a game just for fun, with the files publ
 
 - (WIP) the song "Bopeebo" on all difficulties is now a full chart of Test
 
-- (WIP) the song "Blammed" on all difficulties is now a full chart of Darnell (Peter Griffin Mix)
+- the song "Blammed" on all difficulties is now a full chart of Darnell (Peter Griffin Mix)
 
-- (WIP) the song "Philly Nice" on all difficulties is now a full chart of Apocalypse by Pleasantries
+- (WIP) the song "Philly Nice" on all difficulties is now a full chart of Blammed (Spooky Mix)
 
 - (WIP) the song "Dadbattle" on all difficulties is now a full chart of Godzilla by Eminem and JuiceWrld (999)
 
