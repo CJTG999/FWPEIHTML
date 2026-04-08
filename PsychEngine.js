@@ -165413,11 +165413,11 @@ states_TitleState.prototype = $extend(backend_MusicBeatState.prototype,{
 				_this.fadeTween = flixel_tweens_FlxTween.num(From,To,Duration,{ onComplete : null},$bind(_this,_this.volumeTween));
 				break;
 			case 2:
-				this.createCoolText(["Psych Engine by"],40);
+				this.createCoolText(["SSS by"],40);
 				break;
 			case 4:
-				this.addMoreText("Shadow Mario",40);
-				this.addMoreText("Riveren",40);
+				this.addMoreText("CJTheGamer",40);
+				this.addMoreText("SamuelF",40);
 				break;
 			case 5:
 				this.deleteCoolText();
@@ -165426,7 +165426,7 @@ states_TitleState.prototype = $extend(backend_MusicBeatState.prototype,{
 				this.createCoolText(["Not associated","with"],-40);
 				break;
 			case 8:
-				this.addMoreText("newgrounds",-40);
+				this.addMoreText("The Big E",-40);
 				this.ngSpr.set_visible(true);
 				break;
 			case 9:
@@ -165443,13 +165443,13 @@ states_TitleState.prototype = $extend(backend_MusicBeatState.prototype,{
 				this.deleteCoolText();
 				break;
 			case 14:
-				this.addMoreText("Friday");
+				this.addMoreText("CJ");
 				break;
 			case 15:
-				this.addMoreText("Night");
+				this.addMoreText("Is");
 				break;
 			case 16:
-				this.addMoreText("Funkin");
+				this.addMoreText("Awesome");
 				break;
 			case 17:
 				this.skipIntro();
